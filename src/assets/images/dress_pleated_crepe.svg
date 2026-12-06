@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bg-crepe" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF7F2"/>
+      <stop offset="1" stop-color="#EFE7DA"/>
+    </linearGradient>
+    <linearGradient id="gown-navy" x1="300" y1="68" x2="300" y2="412" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#222D40"/>
+      <stop offset="0.5" stop-color="#172030"/>
+      <stop offset="1" stop-color="#0F1622"/>
+    </linearGradient>
+    <linearGradient id="gold-trim" x1="250" y1="70" x2="350" y2="195" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E7CA7E"/>
+      <stop offset="1" stop-color="#9A7120"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" rx="24" fill="url(#bg-crepe)"/>
+  <ellipse cx="300" cy="414" rx="115" ry="12" fill="#D9CEBD" opacity="0.55"/>
+  <!-- Dress form stand -->
+  <path d="M300 40v28" stroke="#9A7120" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="300" cy="36" r="6" fill="#C7A252"/>
+  <!-- Bodice -->
+  <path d="M258 76c14 14 28 20 42 20s28-6 42-20l14 48-26 52h-60l-26-52 14-48z" fill="url(#gown-navy)"/>
+  <!-- Pleated wrap neckline & waist belt -->
+  <path d="M262 80l38 56 38-56" stroke="url(#gold-trim)" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="268" y="168" width="64" height="10" rx="3" fill="url(#gold-trim)"/>
+  <!-- Flowing pleated maxi skirt -->
+  <path d="M270 178h60l68 228c-38 8-158 8-196 0l68-228z" fill="url(#gown-navy)"/>
+  <path d="M286 178l-34 228M300 178v230M314 178l34 228M276 178l-54 224M324 178l54 224" stroke="#303E57" stroke-width="2" opacity="0.75"/>
+  <!-- Delicate chiffon sleeves -->
+  <path d="M258 76l-28 84 18 8 18-62" fill="#1B2537" opacity="0.88"/>
+  <path d="M342 76l28 84-18 8-18-62" fill="#1B2537" opacity="0.88"/>
+</svg>

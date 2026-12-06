@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bg-shawl" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FAF7F2"/>
+      <stop offset="1" stop-color="#EDE5D7"/>
+    </linearGradient>
+    <linearGradient id="silk-drape" x1="150" y1="90" x2="450" y2="350" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E7CA82"/>
+      <stop offset="0.5" stop-color="#C89F4A"/>
+      <stop offset="1" stop-color="#9A7120"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" rx="24" fill="url(#bg-shawl)"/>
+  <!-- Draped silk evening shawl -->
+  <path d="M160 110c65-28 215-28 280 0l42 155c-74 36-290 36-364 0l42-155z" fill="url(#silk-drape)" opacity="0.22"/>
+  <path d="M175 128c55-22 195-22 250 0 28 72 22 146-12 204-72 24-154 24-226 0-34-58-40-132-12-204z" fill="url(#silk-drape)" opacity="0.88"/>
+  <path d="M196 144c44 48 164 48 208 0" stroke="#FFF6DF" stroke-width="2" opacity="0.65"/>
+  <path d="M188 212c56 42 168 42 224 0" stroke="#FFF6DF" stroke-width="2" opacity="0.5"/>
+  <!-- Minimalist gold clutch bag -->
+  <rect x="218" y="274" width="164" height="92" rx="14" fill="#242220"/>
+  <path d="M224 282h152l-76 42-76-42z" fill="#312E2B"/>
+  <rect x="282" y="316" width="36" height="10" rx="5" fill="#DFC076"/>
+</svg>

@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 450" fill="none">
+  <defs>
+    <linearGradient id="bg-cape" x1="0" y1="0" x2="600" y2="450" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F9F6F0"/>
+      <stop offset="1" stop-color="#ECE3D5"/>
+    </linearGradient>
+    <linearGradient id="emerald-set" x1="300" y1="75" x2="300" y2="395" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2D5E50"/>
+      <stop offset="1" stop-color="#1A3D33"/>
+    </linearGradient>
+    <linearGradient id="gold-cape" x1="250" y1="80" x2="350" y2="210" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E5C87B"/>
+      <stop offset="1" stop-color="#9E7422"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="450" rx="24" fill="url(#bg-cape)"/>
+  <ellipse cx="300" cy="406" rx="98" ry="11" fill="#D5C8B5" opacity="0.55"/>
+  <!-- Mannequin neck -->
+  <path d="M288 48h24v28h-24z" fill="#DFD5C5"/>
+  <path d="M294 34h12v14h-12z" fill="#9A7120"/>
+  <!-- Tailored evening blazer + skirt set -->
+  <path d="M244 82c18-8 94-8 112 0l22 108-22 6-14-64v88h-84v-88l-14 64-22-6 22-108z" fill="url(#emerald-set)"/>
+  <!-- Satin lapel & buttons -->
+  <path d="M272 80l28 66 28-66" stroke="url(#gold-cape)" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="300" cy="166" r="4" fill="#E5C87B"/>
+  <circle cx="300" cy="188" r="4" fill="#E5C87B"/>
+  <!-- Pencil midi skirt -->
+  <path d="M258 220h84l14 170c-30 6-82 6-112 0l14-170z" fill="#1E473B"/>
+  <path d="M300 265v126" stroke="#2D5E50" stroke-width="2"/>
+  <rect x="256" y="216" width="88" height="8" rx="3" fill="url(#gold-cape)"/>
+</svg>
